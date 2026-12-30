@@ -22,3 +22,6 @@
 .comet-state.lock
 .comet-state-transaction.json
 # <<< Comet managed project state <<<
+
+# 本机调研环境（源码路径和浏览器资料位置）
+/research.local.json
